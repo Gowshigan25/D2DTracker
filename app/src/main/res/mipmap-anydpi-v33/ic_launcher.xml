@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
+    <background android:color="#1A237E"/>
+    <foreground>
+        <vector
+            android:width="108dp"
+            android:height="108dp"
+            android:viewportWidth="108"
+            android:viewportHeight="108">
+            <!-- Outer ring -->
+            <path
+                android:fillColor="#FFFFFF"
+                android:pathData="M14,54 A40,40 0 1,0 94,54 A40,40 0 1,0 14,54 Z"/>
+            <path
+                android:fillColor="#1A237E"
+                android:pathData="M23,54 A31,31 0 1,0 85,54 A31,31 0 1,0 23,54 Z"/>
+            <!-- Inner disc -->
+            <path
+                android:fillColor="#FFFFFF"
+                android:pathData="M32,54 A22,22 0 1,0 76,54 A22,22 0 1,0 32,54 Z"/>
+            <!-- Accent centre (achievement dot) -->
+            <path
+                android:fillColor="#E65100"
+                android:pathData="M44,54 A10,10 0 1,0 64,54 A10,10 0 1,0 44,54 Z"/>
+            <!-- Checkmark -->
+            <path
+                android:fillColor="#FFFFFF"
+                android:pathData="M48.6,54.4 L52.1,58.2 L60.2,47.4 L58.0,45.8 L51.9,54.0 L50.3,52.3 Z"/>
+        </vector>
+    </foreground>
+    <monochrome>
+        <vector
+            android:width="108dp"
+            android:height="108dp"
+            android:viewportWidth="108"
+            android:viewportHeight="108">
+            <path
+                android:fillColor="#FFFFFF"
+                android:fillType="evenOdd"
+                android:pathData="M14,54 A40,40 0 1,0 94,54 A40,40 0 1,0 14,54 Z M23,54 A31,31 0 1,0 85,54 A31,31 0 1,0 23,54 Z"/>
+            <path
+                android:fillColor="#FFFFFF"
+                android:pathData="M44,54 A10,10 0 1,0 64,54 A10,10 0 1,0 44,54 Z"/>
+        </vector>
+    </monochrome>
+</adaptive-icon>
+

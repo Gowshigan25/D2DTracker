@@ -1,0 +1,45 @@
+# Build directories
+build/
+.gradle/
+*.apk
+*.aar
+
+# IDE files
+.idea/
+*.iml
+*.iws
+*.ipr
+.DS_Store
+
+# Local properties
+local.properties
+
+# Generated files
+gen/
+bin/
+
+# Gradle wrapper
+gradle-wrapper.jar
+gradle/
+
+# Output files
+out/
+
+# Private files
+*.jks
+*.keystore
+secrets.xml
+
+# Android Studio specific
+.externalNativeBuild
+.cxx/
+
+# Lint/Test files
+lint-results.xml
+test-results/
+
+# Log files
+*.log
+
+# Kotlin
+.kotlin_build/

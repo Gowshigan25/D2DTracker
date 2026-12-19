@@ -1,0 +1,5 @@
+-keep class com.d2dtracker.** { *; }
+-keepclassmembers class com.d2dtracker.** { *; }
+-keep class androidx.** { *; }
+-keep class com.google.** { *; }
+-dontwarn com.google.**

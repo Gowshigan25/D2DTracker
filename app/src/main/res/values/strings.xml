@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">D2DTracker</string>
+    <string name="home">Home</string>
+    <string name="finance">Finance</string>
+    <string name="habits">Habits</string>
+    <string name="journal">Journal</string>
+    <string name="goals">Goals</string>
+    <string name="todos">Todos</string>
+</resources>
